@@ -11,9 +11,10 @@ I’m **Ali Enver Yılmaz**. I built FortuneBound from the game design and React
 Players time taps and directional swipes to fight enemies and clear bosses. Combat earns gold and chests. Players can equip, upgrade, salvage, or list the gear they find. The marketplace shows comparable prices to help sellers price their items, and completed equipment trades contribute to the weekly Merchants’ League.
 
 <p>
-  <img src="farm-combat.png" alt="Timed combat against a Silver Owl in Lantern Grove" width="220">
-  <img src="chest-reward.png" alt="Mythic equipment revealed from a chest, with the Turkish interface" width="188">
-  <img src="marketplace.png" alt="First-time listing guide showing the market average for a sword" width="188">
+  <img src="farm-combat.png" alt="Stage 47 boss combat with numbered tap and directional swipe cues" width="180">
+  <img src="chest-reward.png" alt="Mythic Heart of the Storm revealed from a chest in English" width="180">
+  <img src="marketplace.png" alt="Trade listings for Common, Uncommon, and Epic swords" width="180">
+  <img src="ranked.png" alt="Merchants’ League ranks showing Baron, Master, and Diamond divisions" width="180">
 </p>
 
 ## Engineering decisions
